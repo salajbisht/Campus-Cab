@@ -103,9 +103,9 @@ class RideShareServer {
     this.app.use(this.apiBasePath, (req, res, next) => {
       // Mock user for development - in production this would be real authentication
       req.user = {
-        id: 'a1234567-1234-1234-1234-123456789abc',
-        name: 'Tanmay',
-        email: 'tanmay@example.com'
+        id: 'a1234567-1234-1234-1234-123456789abd',
+        name: 'Salaj',
+        email: 'Salaj@example.com'
       };
       next();
     });

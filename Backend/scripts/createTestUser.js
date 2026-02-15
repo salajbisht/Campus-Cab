@@ -8,7 +8,7 @@ async function createTestUser() {
     
     // Check if user exists
     const existingUser = await prisma.user.findUnique({
-      where: { id: 'a1234567-1234-1234-1234-123456789abc' }
+      where: { id: 'a1234567-1234-1234-1234-123456789abd' }
     });
 
     if (existingUser) {
@@ -19,9 +19,9 @@ async function createTestUser() {
     // Create test user
     const user = await prisma.user.create({
       data: {
-        id: 'a1234567-1234-1234-1234-123456789abc',
-        email: 'tanmay@example.com',
-        name: 'Tanmay',
+        id: 'a1234567-1234-1234-1234-123456789abd',
+        email: 'Salaj@example.com',
+        name: 'Salaj',
         phone: '+91 9876543210',
         year: 3,
         course: 'Computer Science',

@@ -1,13 +1,15 @@
 import axios from 'axios';
 import { Platform } from 'react-native';
 
+const BACKEND_URL = 'http://10.199.17.232:3001/api/v1'
+
 // Dynamic API URL based on platform
 const getApiBaseUrl = () => {
   if (Platform.OS === 'web') {
     return 'http://localhost:3001/api/v1';
   } else {
     // For mobile devices, use your computer's current network IP
-    return 'http://10.176.254.138:3001/api/v1';
+    return BACKEND_URL;
   }
 };
 
@@ -201,10 +203,11 @@ export const rideAPI = {
 // Enhanced connection test function
 requestAPI.testConnection = async () => {
   const testUrls = [
-    'http://10.176.254.138:3001/api/v1',  // Current network IP (priority)
-    'http://10.63.209.138:3001/api/v1',   // Previous IP
-    'http://localhost:3001/api/v1'        // Localhost (for web/emulator)
+    // 'http://10.199.17.255:3001/api/v1',  // Current network IP (priority)
+    // 'http://10.199.17.255:3001/api/v1',   // Previous IP
+    // 'http://localhost:3001/api/v1' ,       // Localhost (for web/emulator)
   ];
+  testUrls.push(BACKEND_URL);
   
   console.log('🔄 Testing backend connection with multiple URLs...');
   

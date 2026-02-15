@@ -245,7 +245,7 @@ Campus-Cab/
 ## Default User Credentials
 
 The app uses mock authentication. Default user:
-- ID: `a1234567-1234-1234-1234-123456789abc`
+- ID: `a1234567-1234-1234-1234-123456789abd`
 - Name: `Tanmay`
 - Email: `tanmay@example.com`
 

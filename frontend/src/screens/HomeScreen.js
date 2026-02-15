@@ -86,7 +86,7 @@ const HomeScreen = () => {
       <StatusBar barStyle="light-content" backgroundColor="#000" />
       <View style={styles.header}>
         <View>
-          <Text style={styles.greeting}>Hey, Tanmay.</Text>
+          <Text style={styles.greeting}>Hey, salaj.</Text>
           <Text style={styles.subText}>How would you like to go today?</Text>
           {/* Connection status indicator */}
           <View style={styles.connectionStatus}>
